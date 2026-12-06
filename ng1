@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navagraha &amp; Parihara Temple Yatra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Noto+Sans+Tamil:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans","Noto Sans Tamil","Nirmala UI",Segoe UI,sans-serif;background:#f4f7fb;color:#1f2937;font-size:17px;line-height:1.6}
+header{background:#1e40af;color:#fff;padding:56px 20px 24px;position:relative}
+header h1{margin:0 0 6px;font-size:28px}
+header p{margin:4px 0}
+.lang{position:absolute;top:12px;right:12px}
+.lang button{font:inherit;font-size:15px;padding:6px 14px;margin-left:6px;border:2px solid #fff;background:none;color:#fff;border-radius:999px;cursor:pointer}
+.lang button.on{background:#fff;color:#1e40af;font-weight:700}
+main{max-width:1000px;margin:0 auto;padding:20px}
+section{background:#fff;border-radius:14px;padding:20px 22px;margin:18px 0;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+h2{color:#1e40af;margin:0 0 12px;font-size:23px}
+h3{margin:18px 0 6px;color:#1e3a8a;font-size:19px}
+.wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{padding:9px 10px;border-bottom:1px solid #e2e8f0;text-align:left;vertical-align:top}
+th{background:#e0e7ff}
+tr.day td{background:#dbeafe;font-weight:700}
+.note{background:#eff6ff;border-left:5px solid #3b82f6;padding:10px 14px;border-radius:8px;margin:12px 0}
+ul{padding-left:22px}
+li{margin:6px 0}
+.card{border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;margin:12px 0}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px}
+dt{font-weight:700;color:#1e3a8a}
+dd{margin:0}
+footer{text-align:center;color:#64748b;font-size:14px;padding:12px}
+@media (max-width:600px){header h1{font-size:22px}dl{grid-template-columns:1fr}dt{margin-top:6px}}
+</style>
+</head>
+<body class="lang-en">
+
+<header>
+  <div class="lang">
+    <button type="button" data-l="en" class="on" onclick="setLang('en')">English</button>
+    <button type="button" data-l="ta" onclick="setLang('ta')">தமிழ்</button>
+  </div>
+  <h1 data-ta="நவக்கிரக &amp; பரிகார கோயில் யாத்திரை">Navagraha &amp; Parihara Temple Yatra</h1>
+  <p data-ta="கோயில் யாத்திரை | 30–31 டிசம்பர் 2026 | புதன்–வியாழன் (மார்கழி மாதம்)">Temple Yatra | 30–31 December 2026 | Wed–Thu (Margazhi month)</p>
+  <p data-ta="பி. வெள்ளாளபாளையம், கோபிச்செட்டிப்பாளையம் → கும்பகோணம் டெல்டா → கோபிச்செட்டிப்பாளையம் | 6 பக்தர்கள், 1 கார், 1 இரவு">P. Vellalapalayam, Gobichettipalayam → Kumbakonam delta → Gobichettipalayam | 6 pilgrims, 1 car, 1 night</p>
+</header>
+
+<main>
+
+<section>
+  <h2 data-ta="ஒரு பார்வையில் பயணம்">Trip at a glance</h2>
+  <ul>
+    <li data-ta="7 கோயில்கள்: திங்களூர், சூரியனார் கோயில், கஞ்சனூர் (முதல் நாள்); ஆலங்குடி, திருப்பாம்புரம், கூத்தனூர், திருநள்ளாறு (இரண்டாம் நாள்).">7 temples: Thingalur, Suryanar Koil, Kanjanur (Day 1); Alangudi, Thirupampuram, Koothanur, Thirunallar (Day 2).</li>
+    <li data-ta="மொத்த தூரம் சுமார் 780 கி.மீ. (முதல் நாள் சுமார் 330 கி.மீ., இரண்டாம் நாள் சுமார் 450 கி.மீ.). இரவு தங்குமிடம்: கும்பகோணம் (ஹோட்டல்களுக்கும் உணவுக்கும் முக்கிய இடம்).">Total distance about 780 km (Day 1 about 330 km, Day 2 about 450 km). Night stay: Kumbakonam (hub for hotels and food).</li>
+    <li data-ta="முதல் நாள் புறப்பாடு: டிசம்பர் 30, புதன் காலை 07:00. இரண்டாம் நாள் கும்பகோணத்திலிருந்து புறப்பாடு: டிசம்பர் 31, வியாழன் காலை 06:15. ஜனவரி 1 அன்று சுமார் 00:30க்கு வீடு.">Day 1 departure: 07:00 on Wed 30 Dec. Day 2 departure from Kumbakonam: 06:15 on Thu 31 Dec. Home about 00:30 on 1 Jan.</li>
+    <li data-ta="அனைத்து தூரங்களும் ஓட்டும் நேரங்களும் காருக்கான சாலை மதிப்பீடுகள்; அன்று Google Maps-இல் சரிபாருங்கள்.">All distances and drive times are road estimates for a car; check them on Google Maps on the day.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 data-ta="1. குடும்பத்தின் பிறந்த நட்சத்திரங்கள் (அர்ச்சனை மற்றும் சங்கல்பத்துக்கு)">1. Family birth stars (for archana and sankalpam)</h2>
+  <p data-ta="அர்ச்சனை கவுண்டரில் உங்கள் பெயர், நட்சத்திரம், ராசியைச் சொல்லுங்கள். கோத்திரம் ஜாதக விவரங்களில் இல்லை; எனவே பெரியவர்களிடம் கேட்டு நிரப்புங்கள்.">Tell the archana counter your name, nakshatra and rasi. Gotram is not in the horoscope data, so please fill it in from your elders.</p>
+  <div class="wrap">
+  <table>
+    <tr><th data-ta="பெயர்">Name</th><th data-ta="பிறந்த தேதி / நேரம்">Birth date / time</th><th data-ta="நட்சத்திரம் – பாதம்">Nakshatra – Padam</th><th data-ta="ராசி">Rasi</th><th data-ta="லக்னம்">Lagna</th><th data-ta="நடப்பு தசை–புக்தி (டிசம்பர் 2026)">Running dasa–bhukti (Dec 2026)</th></tr>
+    <tr><td>Palanisamy V.K. (பழனிசாமி)</td><td>14-07-1973, 10:07 am</td><td>Pooradam – 1 (பூராடம் – 1)</td><td>Dhanusu (தனுசு)</td><td>Simmam (சிம்மம்)</td><td data-ta="ராகு – கேது (மே 4, 2027 வரை)">Rahu – Ketu (to 04-May-2027)</td></tr>
+    <tr><td>Gunasundari V.P., “Guna” (குணசுந்தரி)</td><td>04-04-1979, 10:47 pm</td><td>Punarpoosam – 2 (புனர்பூசம் – 2)</td><td>Mithunam (மிதுனம்)</td><td>Viruchigam (விருச்சிகம்)</td><td data-ta="கேது – சுக்கிரன் (தோராயமாக செப்டம்பர் 2026 – நவம்பர் 2027)">Ketu – Venus (approx. Sep 2026 – Nov 2027)</td></tr>
+    <tr><td>Jeyanth V.P. (ஜெயந்த்)</td><td>08-02-2005, 07:15 pm</td><td>Thiruvonam – 4 (திருவோணம் – 4)</td><td>Makaram (மகரம்)</td><td>Simmam (சிம்மம்)</td><td data-ta="ராகு – சுக்கிரன் (ஜூலை 11, 2028 வரை)">Rahu – Venus (to 11-Jul-2028)</td></tr>
+    <tr><td>Yuvaraj P. (யுவராஜ்)</td><td>20-06-1978, 02:49 am</td><td>Kettai – 2 (கேட்டை – 2)</td><td>Viruchigam (விருச்சிகம்)</td><td>Mesham (மேஷம்)</td><td data-ta="சந்திரன் – குரு (ஏப்ரல் 2027 வரை)">Moon – Jupiter (to Apr 2027)</td></tr>
+    <tr><td>Pushpalatha V.P., “Latha” (புஷ்பலதா)</td><td>12-11-1982, 06:12 am</td><td>Hastham – 1 (ஹஸ்தம் – 1)</td><td>Kanni (கன்னி)</td><td>Thulam (துலாம்)</td><td data-ta="குரு – சந்திரன் (டிசம்பர் 12, 2026 முதல்)">Jupiter – Moon (from 12-Dec-2026)</td></tr>
+    <tr><td>Sivesh Y. (சிவேஷ்)</td><td>18-10-2011, 05:52 am</td><td>Mrigasiridam – 4 (மிருகசீரிடம் – 4)</td><td>Mithunam (மிதுனம்)</td><td>Kanni (கன்னி)</td><td data-ta="ராகு – சுக்கிரன் (ஜனவரி 19, 2027 வரை)">Rahu – Venus (to 19-Jan-2027)</td></tr>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2 data-ta="2. இந்த 7 கோயில்கள் ஏன்">2. Why these 7 temples</h2>
+  <p data-ta="உங்களில் நால்வர் இப்போது ராகு அல்லது கேது தசையில் உள்ளனர் (பழனிசாமி, குணா, ஜெயந்த், சிவேஷ்). அதனால்தான் ராகு, கேது இரண்டையும் ஒரே கோயிலில் வழிபடும் திருப்பாம்புரம் இந்தப் பயணத்தின் மையமாக உள்ளது. மற்றவை உங்கள் ஜாதகங்களையும் இலக்குகளையும் பின்பற்றுகின்றன.">Four of you are in a Rahu or Ketu period right now (Palanisamy, Guna, Jeyanth, Sivesh). That is why Thirupampuram, the single temple that covers Rahu and Ketu together, anchors the trip. The rest follow your charts and goals.</p>
+  <div class="wrap">
+  <table>
+    <tr><th data-ta="கோயில்">Temple</th><th data-ta="முக்கியமாக">Mainly for</th><th data-ta="ஜாதக அடிப்படையிலான காரணம்">Reason from the charts</th></tr>
+    <tr><td data-ta="திருப்பாம்புரம் (ராகு–கேது)">Thirupampuram (Rahu–Ketu)</td><td data-ta="ஆறு பேரும்; குறிப்பாக பழனிசாமி, குணா, ஜெயந்த், சிவேஷ்">All six; especially Palanisamy, Guna, Jeyanth, Sivesh</td><td data-ta="உங்களில் நால்வருக்கு ராகு அல்லது கேது தசை. பழனிசாமியின் சந்திரனும் ராகுவும் சேர்ந்துள்ளனர் (கிரகண யோகம்); இது மனம் மற்றும் ஆரோக்கியத்தில் அழுத்தமாகக் கருதப்படுகிறது. மேலும் இரு பிள்ளைகளும் கவனம் சிதறாமல் நிலைபெறுவதற்காகவும்.">Rahu or Ketu dasa for four of you. Palanisamy's Moon and Rahu are conjunct (grahan yoga), which is read as strain on mind and health. Also for a distraction-free settling of both boys.</td></tr>
+    <tr><td data-ta="திங்களூர் (சந்திரன்)">Thingalur (Chandran)</td><td data-ta="குணா, லதா, யுவராஜ், பழனிசாமி">Guna, Latha, Yuvaraj, Palanisamy</td><td data-ta="குணாவின் சந்திரன் 8ஆம் வீட்டில் (மன அழுத்தம்). யுவராஜ் சந்திர தசையில் உள்ளார்; லதாவின் சந்திர புக்தி டிசம்பர் 12 அன்று தொடங்குகிறது. உயிர்பெற்ற குழந்தையின் கதைக்காகப் பெயர் பெற்ற கோயில் இது; தன் மகனுக்காக குணா செய்யும் பிரார்த்தனைக்குப் பொருத்தமானது.">Guna's Moon is in the 8th house (stress). Yuvaraj is in Moon dasa and Latha's Moon bhukti begins 12 Dec. The temple is known for the story of a child restored to life, a fit for Guna's prayer for her son.</td></tr>
+    <tr><td data-ta="கஞ்சனூர் (சுக்கிரன்)">Kanjanur (Sukran)</td><td data-ta="லதா, குணா, யுவராஜ், ஜெயந்த், சிவேஷ்">Latha, Guna, Yuvaraj, Jeyanth, Sivesh</td><td data-ta="குணா, ஜெயந்த், சிவேஷ் ஆகியோருக்கு சுக்கிர புக்தி நடக்கிறது. லதாவின் லக்ன அதிபதி சுக்கிரன் அஸ்தங்கம். சுக்கிரன் செல்வத்தையும் குடும்ப ஒற்றுமையையும் ஆள்பவர்.">Venus bhukti is running for Guna, Jeyanth and Sivesh. Latha's lagna lord Venus is combust. Venus governs wealth and family harmony.</td></tr>
+    <tr><td data-ta="சூரியனார் கோயில் (சூரியன்)">Suryanar Koil (Suryan)</td><td data-ta="ஜெயந்த், பழனிசாமி">Jeyanth, Palanisamy</td><td data-ta="ஜெயந்தின் சூரியன் 6ஆம் வீட்டில் (போட்டி, சேவை); அரசுப் பணிக்கான உன்னதமான அமைப்பு இது. பழனிசாமியின் லக்ன அதிபதி சூரியன் (ஆரோக்கியம், உயிராற்றல், விளைச்சல்).">Jeyanth's Sun is in the 6th house (competition, service), the classic placement for a government job. Sun is Palanisamy's lagna lord (health, vitality, harvest).</td></tr>
+    <tr><td data-ta="கூத்தனூர் (சரஸ்வதி)">Koothanur (Saraswathi)</td><td data-ta="ஜெயந்த், சிவேஷ், பெண்கள்">Jeyanth, Sivesh, the ladies</td><td data-ta="இரு பிள்ளைகளின் ஜாதகங்களிலும் புதன் அஸ்தங்கம்: கவனம், தேர்வுகள், கற்றல். சரஸ்வதி குடும்பத்தை வழிநடத்தும் பெண்களுக்கும் ஆதரவு தருகிறார்.">Mercury is combust in both boys' charts: focus, exams, learning. Saraswathi also supports the women who guide the family.</td></tr>
+    <tr><td data-ta="திருநள்ளாறு (சனீஸ்வரன்)">Thirunallar (Saneeswaran)</td><td data-ta="பழனிசாமி, லதா, யுவராஜ்">Palanisamy, Latha, Yuvaraj</td><td data-ta="மீன ராசியில் சஞ்சரிக்கும் சனி (தோராயமாக) பழனிசாமியின் சந்திரனுக்கு 4ஆம் இடம் (அர்தாஷ்டமம்), லதாவின் சந்திரனுக்கு 7ஆம் இடம் (கண்டகம்), யுவராஜின் சந்திரனுக்கு 5ஆம் இடம்.">Saturn transiting Meena (approx.) is 4th from Palanisamy's Moon (Ardhashtama), 7th from Latha's (Kandaka) and 5th from Yuvaraj's.</td></tr>
+    <tr><td data-ta="ஆலங்குடி (குரு)">Alangudi (Guru)</td><td data-ta="லதா, யுவராஜ், ஜெயந்த், சிவேஷ்">Latha, Yuvaraj, Jeyanth, Sivesh</td><td data-ta="லதா குரு தசையில்; அதில் குரு அஸ்தங்கம். யுவராஜ் குரு புக்தியில். குரு (தோராயமாக இப்போது சிம்மத்தில்) ஜெயந்தின் சந்திரனுக்கு 8ஆம் இடம். குரு பிள்ளைகளையும் அவர்களின் நிலைபெறுதலையும் ஆள்பவர். வியாழன் குருவின் நாள்.">Latha is in Jupiter dasa with Jupiter combust; Yuvaraj is in Jupiter bhukti. Jupiter (approx. Simmam now) is 8th from Jeyanth's Moon. Guru rules children and their settling. Thursday is Guru's day.</td></tr>
+  </table>
+  </div>
+  <p data-ta="விட்டுவிடப்பட்டவை: திருநாகேஸ்வரம் மற்றும் கீழ்ப்பெரும்பள்ளம் (ராகு, கேது இரண்டையும் திருப்பாம்புரம் உள்ளடக்குகிறது), திட்டை (ஆலங்குடியே முக்கிய குரு ஸ்தலம்), மற்றும் வைத்தீஸ்வரன்கோவில், திருக்கடையூர், பட்டீஸ்வரம், சுவாமிமலை, திருவிடைமருதூர் (நல்ல கோயில்கள், ஆனால் 2 நாட்களுக்கு மிகத் தொலைவு). ஆரோக்கியத்துக்காக வைத்தீஸ்வரன்கோவில் மற்றும் திருக்கடையூருக்கு இன்னொரு பயணம் நன்றாக இருக்கும்.">Left out: Thirunageswaram and Keezhperumpallam (Thirupampuram covers Rahu and Ketu), Thittai (Alangudi is the main Guru sthalam), and Vaitheeswaran, Thirukadaiyur, Patteeswaram, Swamimalai and Thiruvidaimarudur (good temples, but too far for 2 days). Vaitheeswaran and Thirukadaiyur make a good second trip for health.</p>
+</section>
+
+<section>
+  <h2 data-ta="3. முதல் நாள்: புதன்கிழமை, 30 டிசம்பர் 2026">3. Day 1: Wednesday 30 December 2026</h2>
+  <p data-ta="இன்று ராகு காலம் சுமார் 12:00–13:30. அது மதிய உணவுக்கும் ஓட்டுதலுக்கும் ஒதுக்கப்பட்டுள்ளது; தரிசனம் இல்லை.">Rahu Kalam today is about 12:00–13:30. It is kept for lunch and driving, with no darshan.</p>
+  <div class="wrap">
+  <table>
+    <tr><th data-ta="நேரம்">Time</th><th data-ta="நிறுத்தம்">Stop</th><th data-ta="தூரம்">Distance</th><th data-ta="ஓட்ட நேரம்">Drive time</th><th data-ta="குறிப்புகள்">Notes</th></tr>
+    <tr><td>07:00</td><td data-ta="புறப்பாடு: பி. வெள்ளாளபாளையம், கோபிச்செட்டிப்பாளையம்"><b>DEPART:</b> P. Vellalapalayam, Gobichettipalayam</td><td>–</td><td>–</td><td data-ta="உங்கள் இஷ்ட தெய்வத்தை வணங்கி புறப்படுங்கள். பாதை: கோபி → ஈரோடு → கரூர்.">Start with a prayer to your ishta deivam. Route: Gobi → Erode → Karur.</td></tr>
+    <tr><td>09:30</td><td data-ta="கரூர்: காலை உணவு (30 நி.)">Karur: breakfast (30 min)</td><td data-ta="சுமார் 110 கி.மீ.">~110 km</td><td data-ta="2 ம. 30 நி.">2 h 30</td><td data-ta="ஓய்வெடுங்கள், கால்களை நீட்டுங்கள்; விரும்பினால் ஓட்டுநரை மாற்றலாம்.">Rest, stretch, driver change if you wish.</td></tr>
+    <tr><td>10:00</td><td data-ta="கரூரில் இருந்து திருச்சிக்குப் (Tiruchirappalli) புறப்படுதல்">Leave Karur → Tiruchirappalli (Trichy)</td><td data-ta="சுமார் 80 கி.மீ.">~80 km</td><td data-ta="1 ம. 30 நி.">1 h 30</td><td data-ta="தஞ்சாவூர் நோக்கிச் செல்லும் பைபாஸ் வழியாக திருச்சியைக் கடக்கவும்.">Pass Trichy by the bypass towards Thanjavur.</td></tr>
+    <tr><td>~12:40</td><td data-ta="தஞ்சாவூர்: மதிய உணவும் ஓய்வும் (15:15 வரை)">Thanjavur: lunch and rest (to 15:15)</td><td data-ta="சுமார் 55 கி.மீ.">~55 km</td><td data-ta="1 ம. 10 நி.">1 h 10</td><td data-ta="திங்களூர் சுமார் 12:30–16:00 மூடியிருக்கும்; இந்த இடைவெளியில் சாப்பிட்டு ஓய்வெடுங்கள். ராகு காலம் (12:00–13:30) இங்கே வருகிறது.">Thingalur is closed from about 12:30–16:00, so use this gap to eat and rest. Rahu Kalam (12:00–13:30) falls here.</td></tr>
+    <tr><td>16:00–17:00</td><td data-ta="1. திங்களூர்: கைலாசநாதர் (சந்திரன்)"><b>1. THINGALUR:</b> Kailasanathar (Chandran)</td><td data-ta="சுமார் 17 கி.மீ.">~17 km</td><td data-ta="35 நி.">35 min</td><td data-ta="தஞ்சாவூரில் 15:15க்குப் புறப்பட்டு, 15:50க்கு வந்து சேருங்கள். 16:00க்குத் திறக்கும்; 17:00க்குள் அர்ச்சனை செய்யுங்கள். பச்சரிசி, வெள்ளை மலர்கள் சமர்ப்பியுங்கள்.">Leave Thanjavur 15:15, arrive 15:50. Opens 16:00; do archana by 17:00. Offer raw rice, white flowers.</td></tr>
+    <tr><td>18:15–19:00</td><td data-ta="2. சூரியனார் கோயில்: சிவசூரியநாராயணர் (சூரியன்)"><b>2. SURYANAR KOIL:</b> Sivasuryanarayana (Suryan)</td><td data-ta="சுமார் 50 கி.மீ.">~50 km</td><td data-ta="1 ம. 15 நி.">1 h 15</td><td data-ta="திங்களூரில் 17:00 மணிக்குச் சரியாகப் புறப்படுங்கள். சுமார் 20:00க்கு மூடும். ஒன்பது கிரகங்களின் சந்நிதிகளும் இங்கே உள்ளன.">Leave Thingalur 17:00 sharp. Closes about 20:00. All 9 graha shrines are here.</td></tr>
+    <tr><td>19:10–19:55</td><td data-ta="3. கஞ்சனூர்: அக்னீஸ்வரர் (சுக்கிரன்)"><b>3. KANJANUR:</b> Agneeswarar (Sukran)</td><td data-ta="3 கி.மீ.">3 km</td><td data-ta="10 நி.">10 min</td><td data-ta="சில ஆதாரங்கள் 20:00 என்றும், மற்றவை 21:00 என்றும் கூறுகின்றன. காட்டப்பட்ட நேரங்களுக்குப் பிறகு செல்லாதீர்கள்.">Some sources say it closes 20:00, others 21:00. Do not be later than the times shown.</td></tr>
+    <tr><td>20:00</td><td data-ta="கஞ்சனூரில் இருந்து கும்பகோணம் ஹோட்டலுக்குப் புறப்படுதல்">Leave Kanjanur → hotel in Kumbakonam</td><td data-ta="சுமார் 18 கி.மீ.">~18 km</td><td data-ta="35 நி.">35 min</td><td data-ta="சுமார் 20:35க்கு செக்-இன். இரவு உணவும் ஓய்வும். 3 அறைகள் (அல்லது 2 குடும்ப அறைகள்) முன்கூட்டியே பதிவு செய்யுங்கள்.">Check in about 20:35. Dinner and rest. Book 3 rooms (or 2 family rooms) well ahead.</td></tr>
+    <tr class="day"><td colspan="5" data-ta="முதல் நாள் மொத்தம்: சுமார் 330 கி.மீ., ஓட்டுதல் சுமார் 7 ம. 45 நி.">Day 1 total: about 330 km, about 7 h 45 min driving.</td></tr>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2 data-ta="4. இரண்டாம் நாள்: வியாழக்கிழமை, 31 டிசம்பர் 2026">4. Day 2: Thursday 31 December 2026</h2>
+  <p data-ta="இன்று ராகு காலம் சுமார் 13:30–15:00. அது முடிந்த உடனே ஆலங்குடியை அடைவீர்கள்; அதுவரை ஓட்டுதல்.">Rahu Kalam today is about 13:30–15:00. You will be driving and arriving at Alangudi just after it ends.</p>
+  <div class="wrap">
+  <table>
+    <tr><th data-ta="நேரம்">Time</th><th data-ta="நிறுத்தம்">Stop</th><th data-ta="தூரம்">Distance</th><th data-ta="ஓட்ட நேரம்">Drive time</th><th data-ta="குறிப்புகள்">Notes</th></tr>
+    <tr><td>06:15</td><td data-ta="புறப்பாடு: ஹோட்டல், கும்பகோணம்"><b>DEPART:</b> Hotel, Kumbakonam</td><td>–</td><td>–</td><td data-ta="இலேசான காலை உணவு அல்லது காபி. திருப்பாம்புரம் 07:00க்குத் திறக்கும் (சில ஆதாரங்கள் 07:30 என்கின்றன).">Light breakfast or coffee. Thirupampuram opens 07:00 (some sources say 07:30).</td></tr>
+    <tr><td>07:15–08:30</td><td data-ta="4. திருப்பாம்புரம்: சேஷபுரீஸ்வரர் (ராகு–கேது)"><b>4. THIRUPAMPURAM:</b> Seshapureeswarar (Rahu–Ketu)</td><td data-ta="சுமார் 26 கி.மீ.">~26 km</td><td data-ta="50 நி.">50 min</td><td data-ta="ராகு–கேது அர்ச்சனையும் அபிஷேகமும் செய்யுங்கள்; 75 நிமிடங்கள் ஒதுக்குங்கள். உளுந்து / கொள்ளு, நெய் விளக்குகள் சமர்ப்பியுங்கள்.">Do the Rahu–Ketu archana and abhishekam; allow 75 minutes. Offer ulundu / kollu and ghee lamps.</td></tr>
+    <tr><td>09:10–09:55</td><td data-ta="5. கூத்தனூர்: மகா சரஸ்வதி (சரஸ்வதி)"><b>5. KOOTHANUR:</b> Maha Saraswathi (Saraswathi)</td><td data-ta="சுமார் 22 கி.மீ.">~22 km</td><td data-ta="40 நி.">40 min</td><td data-ta="காலை மூடும் நேரம் குறித்து ஆதாரங்கள் முரண்படுகின்றன (11:00 முதல் 13:00 வரை); எனவே முன்கூட்டியே செல்லுங்கள். பிள்ளைகளுக்கான ஆசீர்வாதத்துக்கு பேனாவும் நோட்டுப் புத்தகமும் எடுத்துச் செல்லுங்கள்.">Sources disagree on the morning closing (11:00 to 13:00), so arrive early. Bring pen and notebook for the boys.</td></tr>
+    <tr><td>10:50–12:15</td><td data-ta="6. திருநள்ளாறு: தர்பாரண்யேஸ்வரர் (சனீஸ்வரன்)"><b>6. THIRUNALLAR:</b> Dharbaranyeswarar (Saneeswaran)</td><td data-ta="சுமார் 30 கி.மீ.">~30 km</td><td data-ta="50 நி.">50 min</td><td data-ta="புதுச்சேரி (காரைக்கால்). 12:30–13:00 அளவில் மூடும். நள தீர்த்தத்தில் நீராடிவிட்டு, விநாயகர், சிவன், அம்பாள், கடைசியாக சனீஸ்வரரை தரிசியுங்கள். 11:15க்குள் அடைய வேண்டும்.">In Puducherry (Karaikal). Closes 12:30–13:00. Bathe at Nala Theertham, then Vinayagar, Shiva, Ambal, and Saneeswaran last. Must reach by 11:15.</td></tr>
+    <tr><td>12:30</td><td data-ta="காரைக்காலில் மதிய உணவு (13:30 வரை)">Lunch in Karaikal (to 13:30)</td><td data-ta="சுமார் 7 கி.மீ.">~7 km</td><td data-ta="15 நி.">15 min</td><td data-ta="இடைவேளையை குறுகியதாக வையுங்கள்.">Keep the break short.</td></tr>
+    <tr><td>13:30</td><td data-ta="காரைக்காலில் இருந்து ஆலங்குடி">Karaikal → Alangudi</td><td data-ta="சுமார் 85 கி.மீ.">~85 km</td><td data-ta="2 ம.">2 h</td><td data-ta="சுமார் 15:30க்கு வந்து சேருங்கள். ராகு காலம் 15:00க்கு முடியும். வெளியே கடலை மாலையும் மஞ்சள் மலர்களும் வாங்குங்கள்.">Arrive about 15:30. Rahu Kalam ends 15:00. Buy kadalai malai and yellow flowers outside.</td></tr>
+    <tr><td>16:00–17:30</td><td data-ta="7. ஆலங்குடி: ஆபத்சகாயேஸ்வரர் (குரு)"><b>7. ALANGUDI:</b> Apatsahayeswarar (Guru)</td><td>–</td><td>–</td><td data-ta="16:00க்கு மீண்டும் திறக்கும். வியாழக்கிழமைகளில் வரிசை நீளமாக இருக்கும்; எனவே சிறப்பு தரிசனச் சீட்டு வாங்குங்கள். வழக்கமாக 24 நெய் விளக்குகள் மற்றும் 24 பிரதட்சிணங்கள் செய்யப்படும்.">Reopens 16:00. Thursday queues are long, so buy a special-darshan ticket. 24 ghee lamps and 24 pradakshinas are the usual practice.</td></tr>
+    <tr><td>17:45</td><td data-ta="புறப்பாடு: ஆலங்குடி → கோபிச்செட்டிப்பாளையம்"><b>DEPART:</b> Alangudi → Gobichettipalayam</td><td data-ta="சுமார் 280 கி.மீ.">~280 km</td><td data-ta="5 ம. 45 நி.">5 h 45</td><td data-ta="தஞ்சாவூர், திருச்சி, கரூர், ஈரோடு வழியாக. திருச்சியில் இரவு உணவு (சுமார் 20:00–20:45).">Via Thanjavur, Trichy, Karur, Erode. Dinner in Trichy (about 20:00–20:45).</td></tr>
+    <tr><td>~00:30</td><td data-ta="வீட்டிற்கு வருதல், பி. வெள்ளாளபாளையம்">Arrive home, P. Vellalapalayam</td><td>–</td><td>–</td><td data-ta="புத்தாண்டு இரவு நள்ளிரவுக்குப் பிறகு வருவீர்கள்; பிரிவு 8ல் உள்ள பாதுகாப்புக் குறிப்புகளைப் பாருங்கள்.">Arrival is after midnight on New Year's Eve; see the safety notes in section 8.</td></tr>
+    <tr class="day"><td colspan="5" data-ta="இரண்டாம் நாள் மொத்தம்: சுமார் 450 கி.மீ., ஓட்டுதல் சுமார் 11 ம. 30 நி.">Day 2 total: about 450 km, about 11 h 30 min driving.</td></tr>
+  </table>
+  </div>
+
+  <div class="note">
+    <h3 data-ta="இரண்டாம் நாளில் தாமதமானால்">If you run late on Day 2</h3>
+    <ul>
+      <li data-ta="திருப்பாம்புரம்தான் மிக முக்கியமான நிறுத்தம். மற்ற நிறுத்தங்களைச் சுருக்கினாலும் அதை வைத்துக்கொள்ளுங்கள்.">Thirupampuram is the most important stop. Keep it, even if you cut the other stops short.</li>
+      <li data-ta="திருநள்ளாறுக்கு கடைசியாகப் பாதுகாப்பாக வரக்கூடிய நேரம் 11:15; ஏனெனில் அது 12:30க்குள் மூடிவிடும். கூத்தனூரில் தாமதமானால், அங்கு தரிசனத்தைச் சுருக்குங்கள்.">Latest safe arrival at Thirunallar is 11:15, because it closes by 12:30. If you are behind at Koothanur, shorten the visit there.</li>
+      <li data-ta="திருநள்ளாறு சுமார் 16:00க்கு மீண்டும் திறக்கும். காலையில் தவறவிட்டால், மாலையில் திருநள்ளாறு சென்று ஆலங்குடியைத் தவிர்க்கலாம்; அல்லது தலைகீழாகவும். எது முக்கியம் என்பதைக் குடும்பத்தினரிடம் கேளுங்கள்.">Thirunallar reopens about 16:00. If you miss the morning, visit Thirunallar in the evening and skip Alangudi, or the reverse. Ask the family which matters more.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 data-ta="5. கோயில் விவரங்களும் நேரங்களும்">5. Temple details and timings</h2>
+  <p data-ta="நேரங்கள் பல கோயில் மற்றும் பயண ஆதாரங்களில் வெளியிடப்பட்ட வழக்கமான நேரங்கள். அவை 30 முதல் 60 நிமிடங்கள் வரை முரண்படுகின்றன; எனவே 'இதைச் சுற்றி திட்டமிடுங்கள்' என்பது பாதுகாப்பான நேரம். புறப்படுவதற்கு முன் அழையுங்கள்; சிறப்பு நாட்களில் நேரங்கள் மாறலாம்.">Timings are published pattern times from several temple and travel sources. They disagree by up to 30 to 60 minutes, so the 'Plan around' column is the conservative window. Call before you go; special days can change them.</p>
+
+  <div class="card">
+    <h3 data-ta="1. அருள்மிகு கைலாசநாதர் கோயில் (திங்களூர்): சந்திரன் ஸ்தலம் | திங்களூர் கைலாசநாதர் கோயில்">1. Arulmigu Kailasanathar Temple (Thingalur): Chandran Sthalam  |  திங்களூர் கைலாசநாதர் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="திங்களூர் கிராமம், திருவையாற்றில் இருந்து சுமார் 2 கி.மீ. வட்டம்: திருவையாறு. மாவட்டம்: தஞ்சாவூர், தமிழ்நாடு.">Thingalur village, about 2 km from Thiruvaiyaru. Taluk: Thiruvaiyaru. District: Thanjavur, Tamil Nadu.</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சுவாமி: கைலாசநாதர். அம்பாள்: பெரியநாயகி. கிரகம்: சந்திரன் (Moon).">Swami: Kailasanathar. Ambal: Periyanayaki. Graha: Chandran (Moon).</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="06:00–12:30 மற்றும் 16:00–20:30 (சில ஆதாரங்கள்: 08:00 அல்லது 16:30 திறப்பு; 13:00 மூடல்). இதைச் சுற்றி திட்டமிடுங்கள்: 15:50க்கு வந்து, 17:00க்குள் முடியுங்கள்.">06:00–12:30 and 16:00–20:30 (some sources: 08:00 or 16:30 openings; 13:00 closing). Plan around: arrive 15:50, finish by 17:00.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="குணா, லதா, யுவராஜ், பழனிசாமி.">Guna, Latha, Yuvaraj, Palanisamy.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="பச்சரிசி, வெல்லம், வெள்ளை மலர்கள், வெள்ளைத் துணி.">Raw rice, jaggery, white flowers, white cloth.</dd>
+      <dt data-ta="தொடர்பு">Contact</dt><dd data-ta="+91 4362 262499 (கோயில் அலுவலகம், பொது பட்டியல்களில் இருந்து)">+91 4362 262499 (temple office, from public listings)</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="2. அருள்மிகு சிவசூரியநாராயணர் கோயில் (சூரியனார் கோயில்): சூரியன் ஸ்தலம் | சூரியனார் கோயில்">2. Arulmigu Sivasuryanarayana Temple (Suryanar Koil): Suryan Sthalam  |  சூரியனார் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="சூரியனார் கோயில், அடுதுறை அருகில், கும்பகோணத்தில் இருந்து சுமார் 15 கி.மீ. வட்டம்: திருவிடைமருதூர். மாவட்டம்: தஞ்சாவூர்.">Suryanar Koil, near Aduthurai, about 15 km from Kumbakonam. Taluk: Thiruvidaimarudur. District: Thanjavur.</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சூரியன் (சிவசூரியநாராயணர்), மேற்கு நோக்கியவர்; உஷா தேவி மற்றும் பிரத்யூஷா தேவியுடன். மற்ற எட்டு கிரகங்களுக்கும் இங்கே தனி சந்நிதிகள் உள்ளன.">Suryan (Sivasuryanarayana), facing west, with Usha Devi and Pratyusha Devi. The eight other grahas have their own shrines here.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="06:00–12:30 மற்றும் 16:00–20:00. இதைச் சுற்றி திட்டமிடுங்கள்: 18:15க்கு வந்து, 19:00க்குள் முடியுங்கள்.">06:00–12:30 and 16:00–20:00. Plan around: arrive 18:15, finish by 19:00.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="ஜெயந்த், பழனிசாமி; முழு குடும்பத்துக்கும் நல்லது.">Jeyanth, Palanisamy; good for the whole family.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="கோதுமை, சிவப்பு மலர்கள், வெல்லப் பொங்கல்.">Wheat, red flowers, jaggery pongal.</dd>
+      <dt data-ta="தொடர்பு">Contact</dt><dd>0435 2472349 (public listing)</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="3. அருள்மிகு அக்னீஸ்வரர் கோயில் (கஞ்சனூர்): சுக்கிரன் ஸ்தலம் | கஞ்சனூர் அக்னீஸ்வரர் கோயில்">3. Arulmigu Agneeswarar Temple (Kanjanur): Sukran Sthalam  |  கஞ்சனூர் அக்னீஸ்வரர் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="கஞ்சனூர், சூரியனார் கோயிலில் இருந்து 3 கி.மீ. வட்டம்: திருவிடைமருதூர். மாவட்டம்: தஞ்சாவூர்.">Kanjanur, 3 km from Suryanar Koil. Taluk: Thiruvidaimarudur. District: Thanjavur.</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சுவாமி: அக்னீஸ்வரர். அம்பாள்: கற்பகாம்பாள். கிரகம்: சுக்கிரன், லிங்கத்தினுள் வழிபடப்படுகிறார்; தனி சுக்கிர சிலை இல்லை.">Swami: Agneeswarar. Ambal: Karpagambal. Graha: Sukran, worshipped within the lingam; there is no separate Sukran idol.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="06:00 அல்லது 07:00 முதல் 12:00 அல்லது 12:30 வரை, மற்றும் 16:00–21:00 (சில ஆதாரங்கள் 20:00 என்கின்றன). இதைச் சுற்றி திட்டமிடுங்கள்: 19:10க்கு வந்து, 19:55க்குள் முடியுங்கள்.">06:00 or 07:00 to 12:00 or 12:30, and 16:00–21:00 (a few sources say 20:00). Plan around: arrive 19:10, finish by 19:55.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="லதா, குணா, யுவராஜ், ஜெயந்த், சிவேஷ்.">Latha, Guna, Yuvaraj, Jeyanth, Sivesh.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="வெள்ளை மலர்கள், வெள்ளைத் துணி, வெள்ளை மொச்சை.">White flowers, white cloth, white mochai.</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="4. ஸ்ரீ சேஷபுரீஸ்வரர் கோயில் (பாம்புரநாதர்): திருப்பாம்புரம் | திருப்பாம்புரம் சேஷபுரீஸ்வரர் கோயில்">4. Sri Seshapureeswarar Temple (Pampuranathar): Thirupampuram  |  திருப்பாம்புரம் சேஷபுரீஸ்வரர் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="திருப்பாம்புரம், சுரக்குடி பகுதி, பேராலத்தில் இருந்து சுமார் 8 கி.மீ., கும்பகோணத்துக்கு கிழக்கே 26 கி.மீ. வட்டம்: குடவாசல். மாவட்டம்: திருவாரூர். PIN 612 203.">Thirupampuram, Surakkudi area, about 8 km from Peralam and 26 km east of Kumbakonam. Taluk: Kudavasal. District: Thiruvarur. PIN 612 203.</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சுவாமி: சேஷபுரீஸ்வரர். அம்பாள்: வண்டார் பூங்குழலி (பிரமராம்பிகை). ராகுவும் கேதுவும் இங்கே ஒன்றாக வழிபடப்படுகின்றனர்.">Swami: Seshapureeswarar. Ambal: Vandaar Poonkuzhali (Bramarambigai). Rahu and Ketu are worshipped here together.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="07:00 அல்லது 07:30 முதல் 12:00–12:30 வரை, மற்றும் 16:00–20:00. இதைச் சுற்றி திட்டமிடுங்கள்: 07:15க்கு வந்து, 08:30க்குள் முடியுங்கள். புதன்கிழமைகளில் ராகு–கேது பூஜை நேரங்கள் சிறப்பானவை; நீங்கள் வருவது வியாழக்கிழமை.">07:00 or 07:30 to 12:00–12:30, and 16:00–20:00. Plan around: arrive 07:15, finish by 08:30. Wednesdays have special Rahu–Ketu pooja timings; you are here on Thursday.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="ஆறு பேரும்; குறிப்பாக பழனிசாமி, குணா, ஜெயந்த், சிவேஷ்.">All six; especially Palanisamy, Guna, Jeyanth, Sivesh.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="ராகுவுக்கு உளுந்து, கேதுவுக்கு கொள்ளு, நெய் விளக்குகள்.">Ulundu (urad) for Rahu, kollu (horse gram) for Ketu, ghee lamps.</dd>
+      <dt data-ta="தொடர்பு">Contact</dt><dd>+91 435 246 9555</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="5. அருள்மிகு மகா சரஸ்வதி கோயில் (கூத்தனூர்) | கூத்தனூர் மகா சரஸ்வதி கோயில்">5. Arulmigu Maha Saraswathi Temple (Koothanur)  |  கூத்தனூர் மகா சரஸ்வதி கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="கூத்தனூர், அரசலாற்றங்கரையில், பூந்தோட்டம் அஞ்சல். வட்டம்: நன்னிலம். மாவட்டம்: திருவாரூர். PIN 609 503.">Koothanur, on the Arasalar river, Poonthottam Post. Taluk: Nannilam. District: Thiruvarur. PIN 609 503.</dd>
+      <dt data-ta="தெய்வம்">Deity</dt><dd data-ta="மூலவர் மகா சரஸ்வதி தேவி. தமிழ்நாட்டில் அவருக்கு மட்டுமே அர்ப்பணிக்கப்பட்ட முக்கியமான கோயில் இது என்று விவரிக்கப்படுகிறது.">Goddess Maha Saraswathi, the main deity. It is described as the only major temple in Tamil Nadu dedicated solely to her.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="07:30–13:00 மற்றும் 16:00–20:30. சில ஆதாரங்கள் காலை நேரத்தை 11:00 மணிக்கே மூடுகின்றன. இதைச் சுற்றி திட்டமிடுங்கள்: 09:10க்கு வந்து, 09:55க்குள் முடியுங்கள்.">07:30–13:00 and 16:00–20:30. Some sources close the morning session as early as 11:00. Plan around: arrive 09:10, finish by 09:55.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="ஜெயந்த், சிவேஷ், பெண்கள்.">Jeyanth, Sivesh, the ladies.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="வெள்ளை மலர்கள், இனிப்புப் பொங்கல், பிள்ளைகளின் ஆசீர்வாதத்துக்காக பேனா அல்லது நோட்டுப் புத்தகம்.">White flowers, sweet pongal, and a pen or notebook for the boys' blessing.</dd>
+      <dt data-ta="தொடர்பு">Contact</dt><dd>04366 239909</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="6. அருள்மிகு தர்பாரண்யேஸ்வரர் கோயில் (திருநள்ளாறு சனீஸ்வரன் கோயில்) | திருநள்ளாறு தர்ப்பாரண்யேஸ்வரர் கோயில்">6. Arulmigu Dharbaranyeswarar Temple (Thirunallar Saneeswaran Temple)  |  திருநள்ளாறு தர்ப்பாரண்யேஸ்வரர் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="திருநள்ளாறு, காரைக்கால் நகரில் இருந்து சுமார் 5–6 கி.மீ. காரைக்கால் மாவட்டம், புதுச்சேரி ஒன்றியப் பிரதேசம் (தமிழ்நாடு அல்ல).">Thirunallar, about 5–6 km from Karaikal town. Karaikal district, Puducherry UT (not Tamil Nadu).</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சுவாமி: தர்ப்பாரண்யேஸ்வரர். அம்பாள்: பிராணாம்பிகை. கிரகம்: சனீஸ்வரன், தனி சந்நிதியில்.">Swami: Dharbaranyeswarar. Ambal: Pranambikai. Graha: Saneeswaran, in a separate shrine.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="06:00–12:30 (சிலர் 13:00 என்கின்றனர்) மற்றும் 16:00–21:00 (சனிக்கிழமை மாலைகளில் 17:00 முதல்). இதைச் சுற்றி திட்டமிடுங்கள்: 10:50க்கு வந்து, 12:15க்குள் முடியுங்கள்.">06:00–12:30 (some say 13:00) and 16:00–21:00 (Saturday evenings from 17:00). Plan around: arrive 10:50, finish by 12:15.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="பழனிசாமி, லதா, யுவராஜ்.">Palanisamy, Latha, Yuvaraj.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="எள் எண்ணெய் விளக்குகள் (எள் தீபம்), எள் சாதம், கருப்பு அல்லது அடர் நீல நிறத் துணி. உள்ளே புகைப்படம் எடுக்கத் தடை.">Sesame-oil lamps (ellu deepam), sesame rice, black or dark blue cloth. Photography is not allowed inside.</dd>
+      <dt data-ta="குறிப்பு">Tip</dt><dd data-ta="விரும்பினால் நள தீர்த்தத்தில் நீராடுங்கள்; பின்னர் விநாயகர், தர்ப்பாரண்யேஸ்வரர், அம்பாள், கடைசியாக சனீஸ்வரர்.">Bathe in Nala Theertham if you wish, then Vinayagar, Dharbaranyeswarar, Ambal, and Saneeswaran last.</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3 data-ta="7. அருள்மிகு ஆபத்சகாயேஸ்வரர் கோயில் (ஆலங்குடி): குரு ஸ்தலம் | ஆலங்குடி ஆபத்சகாயேஸ்வரர் கோயில்">7. Arulmigu Apatsahayeswarar Temple (Alangudi): Guru Sthalam  |  ஆலங்குடி ஆபத்சகாயேஸ்வரர் கோயில்</h3>
+    <dl>
+      <dt data-ta="இருப்பிடம்">Location</dt><dd data-ta="ஆலங்குடி, கும்பகோணத்தில் இருந்து சுமார் 17 கி.மீ., நீடாமங்கலம் அருகில். வட்டம்: வலங்கைமான். மாவட்டம்: திருவாரூர்.">Alangudi, about 17 km from Kumbakonam, near Needamangalam. Taluk: Valangaiman. District: Thiruvarur.</dd>
+      <dt data-ta="தெய்வங்கள்">Deities</dt><dd data-ta="சுவாமி: ஆபத்சகாயேஸ்வரர். அம்பாள்: இளவார்குழலி. கிரகம்: குரு, தட்சிணாமூர்த்தியாக வழிபடப்படுகிறார்.">Swami: Apatsahayeswarar. Ambal: Elavarkuzhali. Graha: Guru, worshipped as Dakshinamurthy.</dd>
+      <dt data-ta="வழக்கமான நேரங்கள்">Usual timings</dt><dd data-ta="06:00–13:00 மற்றும் 16:00–20:30 (சிலர் 12:30 மூடல் என்கின்றனர்). இதைச் சுற்றி திட்டமிடுங்கள்: 15:30க்கு வந்து, 16:00க்கு உள்ளே செல்லுங்கள்.">06:00–13:00 and 16:00–20:30 (some say 12:30 closing). Plan around: arrive 15:30, enter at 16:00.</dd>
+      <dt data-ta="யார்">Who</dt><dd data-ta="லதா, யுவராஜ், ஜெயந்த், சிவேஷ்.">Latha, Yuvaraj, Jeyanth, Sivesh.</dd>
+      <dt data-ta="காணிக்கைகள்">Offerings</dt><dd data-ta="கடலை மாலை, மஞ்சள் மலர்கள், 24 பிரதட்சிணங்களுடன் 24 நெய் விளக்குகள்.">Chickpea garland (kadalai malai), yellow flowers, 24 ghee lamps with 24 pradakshinas.</dd>
+      <dt data-ta="குறிப்பு">Tip</dt><dd data-ta="வியாழக்கிழமை வரிசை நீளமாக இருக்கும்; எனவே உடனே சிறப்பு தரிசனச் சீட்டு வாங்குங்கள்.">Thursday queues are long, so buy a special-darshan ticket at once.</dd>
+    </dl>
+  </div>
+</section>
+
+<section>
+  <h2 data-ta="6. தோராயமான பட்ஜெட் (மதிப்பீடுகள்)">6. Rough budget (estimates)</h2>
+  <div class="wrap">
+  <table>
+    <tr><th data-ta="பொருள்">Item</th><th data-ta="மதிப்பீடு (ரூ.)">Estimate (Rs.)</th><th data-ta="குறிப்புகள்">Notes</th></tr>
+    <tr><td data-ta="எரிபொருள் (சுமார் 780 கி.மீ.)">Fuel (about 780 km)</td><td>5,500 – 6,500</td><td data-ta="காரைப் பொறுத்தது.">Depends on the car.</td></tr>
+    <tr><td data-ta="சுங்கக் கட்டணம்">Tolls</td><td>1,000 – 2,000</td><td data-ta="FASTag-இல் போதிய இருப்பு வைத்திருங்கள்.">Keep FASTag topped up.</td></tr>
+    <tr><td data-ta="ஹோட்டல், கும்பகோணம் (3 அறைகள், 1 இரவு)">Hotel, Kumbakonam (3 rooms, 1 night)</td><td>6,000 – 10,000</td><td data-ta="இப்போதே பதிவு செய்யுங்கள். டிசம்பர் 31 உச்ச பருவம்.">Book now. 31 Dec is peak season.</td></tr>
+    <tr><td data-ta="உணவு, 6 பேருக்கு 3 வேளை + சிற்றுண்டி">Food, 3 meals + snacks for 6</td><td>4,500 – 6,000</td><td data-ta="மார்கழி மற்றும் விடுமுறை கூட்டம்.">Margazhi and holiday crowds.</td></tr>
+    <tr><td data-ta="அர்ச்சனை, சிறப்பு தரிசனம், காணிக்கைகள்">Archana, special darshan, offerings</td><td>2,500 – 4,000</td><td data-ta="சிறப்பு தரிசனக் கட்டணம் கோயிலுக்கு கோயில் மாறும்.">Special darshan prices vary by temple.</td></tr>
+    <tr><td data-ta="ஓட்டுநர் படி">Driver bata</td><td>1,000 – 1,500</td><td data-ta="நீண்ட இரண்டாம் நாளுக்கு ஒரு டிப்ஸ் சேர்க்கவும்.">Add a tip for the long Day 2.</td></tr>
+    <tr class="day"><td data-ta="மொத்தம்">Total</td><td data-ta="சுமார் 22,000 – 32,000">about 22,000 – 32,000</td><td data-ta="முழுக் குழுவுக்கும்.">For the whole group.</td></tr>
+  </table>
+  </div>
+</section>
+
+<section>
+  <h2 data-ta="7. எடுத்துச் செல்ல வேண்டியவை">7. What to carry</h2>
+  <ul>
+    <li data-ta="பாரம்பரிய உடை: ஆண்களுக்கு வேட்டியும் சட்டையும், பெண்களுக்கு சேலை அல்லது சல்வார். சில சந்நிதிகளில் குட்டைக் காற்சட்டையோ கைகளில்லாத மேலாடையோ அனுமதி இல்லை.">Traditional dress: veshti and shirt for the men, saree or salwar for the ladies. Some shrines do not allow shorts or sleeveless tops.</li>
+    <li data-ta="குடும்பம் அந்த வழக்கத்தைப் பின்பற்றினால், திருநள்ளாறுக்கு அடர் நிற உடைகள் ஒரு செட்.">A dark set of clothes for Thirunallar if the family follows that practice.</li>
+    <li data-ta="அர்ச்சனை கவுண்டர், வாகன நிறுத்தம், காணிக்கைகளுக்கு சிறிய நோட்டுகளில் பணம்; UPI எல்லா இடங்களிலும் வேலை செய்யாது.">Cash in small notes for archana counters, parking and offerings; UPI may not work everywhere.</li>
+    <li data-ta="ஜெயந்தும் சிவேஷும் கூத்தனூருக்கு எடுத்துச் செல்ல பேனா, நோட்டுப் புத்தகம், படிப்புப் பொருட்கள்.">Pen, notebook and study material for Jeyanth and Sivesh to bring to Koothanur.</li>
+    <li data-ta="தண்ணீர், சிற்றுண்டிகள், வழக்கமான மருந்துகள் (குறிப்பாக பழனிசாமிக்கு), மார்கழியின் குளிர்ந்த காலைகளுக்கு ஒரு லேசான சால்வை.">Water, snacks and any regular medicines (Palanisamy especially), plus a light shawl for the cold Margazhi mornings.</li>
+    <li data-ta="அடையாள அட்டைகள், FASTag, ஹோட்டல் பதிவின் அச்சுப்பிரதி, ஒவ்வொரு கோயிலின் தொலைபேசி எண்கள்.">ID cards, FASTag, hotel booking printout, and the phone numbers of each temple.</li>
+    <li data-ta="போன் சார்ஜர்கள் அல்லது பவர் பேங்க். பெரும்பாலான கருவறைகளுக்குள் புகைப்படம் எடுக்கத் தடை.">Phone chargers or power bank. Photography is not allowed inside most sanctums.</li>
+  </ul>
+</section>
+
+<section>
+  <h2 data-ta="8. பாதுகாப்பும் நடைமுறைக் குறிப்புகளும்">8. Safety and practical notes</h2>
+  <h3 data-ta="ஓட்டுநரும் இரவுப் பயணமும்">Driver and night driving</h3>
+  <ul>
+    <li data-ta="இரண்டாம் நாள் சுமார் 11.5 மணி நேர ஓட்டுதல். திருச்சிக்குப் பிறகு ஓட்டத் தெரிந்த இன்னொருவர் ஓட்டட்டும்.">Day 2 is about 11.5 hours of driving. Have a second person who can drive take a turn after Trichy.</li>
+    <li data-ta="திருச்சி அல்லது தஞ்சாவூரில் ஓட்டுநர் களைப்பாக இருந்தால், அங்கேயே இரவு தங்கி ஜனவரி 1 அன்று வீடு திரும்புங்கள். இந்தப் பயணத்தில் அன்றே இரவு வீடு திரும்ப வேண்டிய அவசியம் இல்லை.">If the driver is tired at Trichy or Thanjavur, stay the night there and drive home on 1 January. Nothing in the trip needs you home the same night.</li>
+    <li data-ta="ஒவ்வொரு 2 மணி நேரத்துக்கும் சிறு இடைவேளை எடுங்கள். புத்தாண்டு இரவு சாலைகளில் போக்குவரத்து அதிகமாகவும், குடிபோதையில் ஓட்டுபவர்கள் இருக்கக்கூடும்; நெடுஞ்சாலையில் கவனமாக இருங்கள்.">Take a short break every 2 hours. New Year's Eve night roads have more traffic and drunk drivers; stay alert on the highway.</li>
+  </ul>
+  <ul>
+    <li data-ta="நேரங்களைச் சரிபாருங்கள்: ஒவ்வொரு கோயிலையும் 2–3 நாட்களுக்கு முன் அழையுங்கள்; குறிப்பாக திங்களூர், கூத்தனூர், சூரியனார் கோயில்.">Check timings: call each temple 2–3 days before, especially Thingalur, Koothanur and Suryanar Koil.</li>
+    <li data-ta="முன்கூட்டியே ஹோட்டல் பதிவு செய்யுங்கள்: மார்கழியும் புத்தாண்டு விடுமுறையும் சேர்ந்து கும்பகோணத்தை விரைவில் நிரப்பிவிடும்.">Book the hotel early: Margazhi plus the New Year holidays fills Kumbakonam quickly.</li>
+    <li data-ta="ஜோதிடத்தை உறுதிப்படுத்துங்கள்: குடும்ப புரோகிதரிடம் கோசார நிலைகளையும் அன்றைய திதியையும் பஞ்சாங்கத்துடன் சரிபார்க்கச் சொல்லுங்கள்.">Confirm the astrology: have your family priest check transits and the day's tithi against the panchangam.</li>
+    <li data-ta="நலன்: பெண்கள் முடிவெடுப்பார்கள்; எனவே அவர்களே வேகத்தை நிர்ணயிக்கட்டும். குடும்பத்தை அவசரப்படுத்துவதற்குப் பதிலாக ஒரு நிறுத்தத்தைத் தவிர்க்கலாம்.">Wellbeing: the ladies decide, so let them set the pace. Skip a stop rather than rush the family.</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>Navagraha &amp; Parihara Temple Yatra · 30–31 December 2026</footer>
+
+<script>
+document.querySelectorAll('[data-ta]').forEach(function (el) { el.dataset.en = el.innerHTML; });
+function setLang(l) {
+  document.querySelectorAll('[data-ta]').forEach(function (el) {
+    el.innerHTML = l === 'ta' ? el.dataset.ta : el.dataset.en;
+  });
+  document.documentElement.lang = l;
+  document.body.className = 'lang-' + l;
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.classList.toggle('on', b.dataset.l === l);
+  });
+}
+</script>
+</body>
+</html>
